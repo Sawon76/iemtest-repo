@@ -1,0 +1,7 @@
+{
+  "name": "MY BUDGET",
+  "description": "A modern, premium, personal finance and budgeting application with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
